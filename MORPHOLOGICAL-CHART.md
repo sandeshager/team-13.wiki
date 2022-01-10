@@ -1,0 +1,3 @@
+|FUNCTION|MEANS 1|MEANS 2|MEANS 3|MEANS 4|
+|--------|-------|-------|-------|-------|
+|MOVEMENT|![](https://image.made-in-china.com/202f0j00qEVUtigmJRkn/Swivel-PU-Scaffold-Caster-Wheel.jpg)|![](https://studiousguy.com/wp-content/uploads/2021/04/Wheel-and-Axle-Simple-Machine.jpg)|![](https://i1.wp.com/52.0.170.206/wp-content/uploads/2020/10/chain-drive.jpg?fit=617%2C463)|![](https://solicstores.in/wp-content/uploads/2020/07/10x4-wheel-6mm-shaft-HIGH-QUALITY-1-scaled.jpg)|  
